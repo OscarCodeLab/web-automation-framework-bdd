@@ -1,0 +1,160 @@
+2025-09-28 14:39:57,707 - stepDefination.Steps - INFO - Chrome browser launched and maximized.
+2025-09-28 14:39:59,658 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 14:39:59,982 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 14:40:04,209 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 14:40:05,121 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 14:40:05,285 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 14:40:06,641 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-28 14:40:06,804 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-28 14:40:07,664 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-28 14:40:07,746 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-28 14:46:53,785 - stepDefination.Steps - INFO - Chrome browser launched and maximized.
+2025-09-28 14:46:55,936 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 14:46:56,279 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 14:46:59,716 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 14:47:01,158 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 14:47:01,344 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 14:47:02,831 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-28 14:47:02,997 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-28 14:47:03,894 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-28 14:47:03,992 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-28 14:58:49,607 - stepDefination.Steps - INFO - Chrome browser launched and maximized.
+2025-09-28 14:58:52,101 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 14:58:52,454 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 14:58:56,581 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 14:58:58,258 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 14:58:58,517 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 14:59:00,165 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-28 14:59:01,392 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-28 14:59:01,609 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-28 14:59:01,764 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-28 14:59:02,090 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-28 14:59:02,472 - stepDefination.Steps - INFO - Browser closed.
+2025-09-28 15:21:38,915 - stepDefination.Steps - INFO - Chrome browser launched and maximized.
+2025-09-28 15:21:40,930 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 15:21:41,308 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 15:21:45,281 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 15:21:46,677 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 15:21:46,844 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 15:21:48,525 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-28 15:21:49,361 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-28 15:21:49,531 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-28 15:21:49,629 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-28 15:21:49,926 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-28 15:21:50,245 - stepDefination.Steps - INFO - Browser closed.
+2025-09-28 15:31:15,927 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-28 15:31:36,639 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 15:34:11,800 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-28 15:34:13,471 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 15:34:14,002 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 15:34:38,818 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 15:34:38,845 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 15:34:39,016 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 15:35:08,934 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-28 15:35:10,707 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 15:35:11,059 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 15:35:36,144 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 15:35:36,169 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 15:35:36,325 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 15:36:36,446 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-28 15:36:38,317 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-28 15:36:38,683 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-28 15:37:02,151 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-28 15:37:03,145 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-28 15:37:03,311 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-28 15:37:24,801 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-28 15:37:24,993 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-28 15:37:25,159 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-28 15:37:26,099 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 22:55:57,278 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 22:55:58,424 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 22:55:59,883 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 22:56:23,658 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 22:56:23,695 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 22:56:24,004 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:02:10,861 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:02:13,810 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:02:14,182 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:02:38,351 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:02:38,378 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:02:38,704 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:09:53,295 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:09:55,072 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:09:55,484 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:09:55,603 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:09:58,552 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:09:59,946 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:10:01,523 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:10:02,447 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:10:02,673 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:10:02,789 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:12:29,354 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:12:31,202 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:12:31,700 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:12:35,101 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:12:36,248 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:12:36,487 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:12:37,977 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:12:39,023 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:12:39,294 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:12:39,432 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:18:00,992 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:18:02,673 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:18:03,260 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:18:06,495 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:18:06,536 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:18:07,937 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:18:09,316 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:18:09,545 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:18:10,498 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:18:10,838 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:18:11,076 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-29 23:18:12,377 - stepDefination.Steps - INFO - Browser closed.
+2025-09-29 23:21:33,859 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:21:34,949 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:21:36,150 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:21:39,908 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:21:39,930 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:21:41,399 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:21:42,975 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:21:43,183 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:21:44,227 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:21:44,381 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:21:44,597 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-29 23:21:44,959 - stepDefination.Steps - INFO - Browser closed.
+2025-09-29 23:24:18,302 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:24:19,977 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:24:20,384 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:24:24,031 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:24:24,058 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:24:25,387 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:24:26,985 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:24:27,957 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:24:28,156 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:24:28,300 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:24:28,639 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-29 23:24:28,953 - stepDefination.Steps - INFO - Browser closed.
+2025-09-29 23:48:07,926 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:48:09,698 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:48:10,096 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:48:13,864 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:48:14,745 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:48:14,906 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:48:16,222 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:48:17,082 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:48:17,268 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:48:17,420 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:48:17,664 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-29 23:48:18,213 - stepDefination.Steps - INFO - Browser closed.
+2025-09-29 23:55:03,157 - stepDefination.Steps - INFO - browser launched and maximized.
+2025-09-29 23:55:04,982 - stepDefination.Steps - INFO - Navigated to URL: http://admin-demo.nopcommerce.com/login
+2025-09-29 23:55:05,640 - stepDefination.Steps - INFO - Entered login credentials: Email = admin@yourstore.com, Password = admin
+2025-09-29 23:55:09,919 - stepDefination.Steps - INFO - Clicked on Login button.
+2025-09-29 23:55:10,693 - stepDefination.Steps - INFO - Dashboard page title fetched: Dashboard / nopCommerce administration
+2025-09-29 23:55:10,939 - stepDefination.Steps - INFO - Clicked on Customers menu.
+2025-09-29 23:55:12,731 - stepDefination.Steps - INFO - Clicked on Customer menu item.
+2025-09-29 23:55:13,588 - stepDefination.Steps - INFO - Entered customer first name: Brenda
+2025-09-29 23:55:13,753 - stepDefination.Steps - INFO - Entered customer last name: Lindgren
+2025-09-29 23:55:13,887 - stepDefination.Steps - INFO - Clicked on Search button.
+2025-09-29 23:55:14,161 - stepDefination.Steps - INFO - Search result for name 'Brenda Lindgren': true
+2025-09-29 23:55:14,460 - stepDefination.Steps - INFO - Browser closed.
